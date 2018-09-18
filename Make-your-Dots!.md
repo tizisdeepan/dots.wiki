@@ -12,27 +12,28 @@ dependencies {
 ```
 
 ### In your project level gradle file, add this
-`allprojects {`
-		`repositories {`
-			`...`
-			`maven { url 'https://jitpack.io' }`
-		`}`
-	`}`
+```
+allprojects {
+    repositories {
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
 
 ### Use DotsIndicator in you layout.xml like this,
 ```xml
 <com.make.dots.dotsindicator.DotsIndicator
-                android:id="@+id/dotsIndicator"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
-                android:background="@drawable/dots_background"
-                android:padding="6dp"
-                app:dot_drawable="@drawable/ic_dot_darkgrey"
-                app:dot_drawable_unselected="@drawable/ic_dot_lightgrey"
-                app:dot_height="8dp"
-                app:dot_margin="6dp"
-                app:dot_width="8dp" />
+    android:id="@+id/dotsIndicator"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/dots_background"
+    android:padding="6dp"
+    app:dot_drawable="@drawable/ic_dot_darkgrey"
+    app:dot_drawable_unselected="@drawable/ic_dot_lightgrey"
+    app:dot_height="8dp"
+    app:dot_margin="6dp"
+    app:dot_width="8dp" />
 ```
 
 ### Link your View Pager with the Dots Indicator like this,
