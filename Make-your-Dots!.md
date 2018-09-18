@@ -1,1 +1,1 @@
- ![Screenshot 1](https://github.com/tizisdeepan/dots/raw/master/screenshots/Screenshot_20180918-171124.png)  ![Screenshot 2](https://github.com/tizisdeepan/dots/raw/master/screenshots/Screenshot_20180918-171130.png)
+ ![Screenshot 1](https://github.com/tizisdeepan/dots/raw/master/screenshots/ss1.png)  ![Screenshot 2](https://github.com/tizisdeepan/dots/raw/master/screenshots/ss2.png)
