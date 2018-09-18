@@ -5,9 +5,9 @@
 
 ## Implementation
 ### In your app module gradle file, add this
-`dependencies {`
-	        `implementation 'com.github.tizisdeepan:dots:1.0.0'`
-	`}`
+```dependencies {
+	        implementation 'com.github.tizisdeepan:dots:1.0.0'
+	}```
 
 ### In your project level gradle file, add this
 `allprojects {`
