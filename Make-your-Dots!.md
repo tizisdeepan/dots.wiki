@@ -1,7 +1,7 @@
 # Welcome to the dots wiki!
 
 ## What is Dots?
-### Dots is a library that helps in adding a simple yet effective dots indicator for the View Pagers used in your android code. It combines the usage of observers and state drawables to indicate the current visible page's position in a expressive way.
+### Dots is a library that helps in adding a simple yet effective dots indicator for the View Pagers used in your android code. It combines the usage of observers and state drawables to indicate the current visible page's position in a badass way.
 
 ## Implementation
 ### [1] In your app module gradle file
