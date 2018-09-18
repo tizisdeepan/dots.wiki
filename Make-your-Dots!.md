@@ -1,1 +1,1 @@
- ![Screenshot 1](https://github.com/tizisdeepan/dots/raw/master/screenshots/ss1.png)  ![Screenshot 2](https://github.com/tizisdeepan/dots/raw/master/screenshots/ss2.png)
+ 
