@@ -7,7 +7,7 @@
 ### [1] In your app module gradle file
 ```
 dependencies {
-    implementation 'com.github.tizisdeepan:dots:1.0.0'
+    implementation 'com.github.tizisdeepan:dots:1.0.1'
 }
 ```
 
