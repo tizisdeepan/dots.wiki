@@ -37,7 +37,9 @@ allprojects {
 ```
 
 ### Link your View Pager with the Dots Indicator like this,
-`dotsIndicator.setViewPager(imageViewPager)`
-        `imageViewPager.adapter?.registerDataSetObserver(dotsIndicator.dataSetObserver)`
+```kotlin
+dotsIndicator.setViewPager(imageViewPager)
+imageViewPager.adapter?.registerDataSetObserver(dotsIndicator.dataSetObserver)
+```
 
 Voila! You have implemented a simple dots indicator for your View Pager now!
