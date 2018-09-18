@@ -4,14 +4,14 @@
 ### Dots is a repo that helps in adding a simple yet effective dots indicator for the View Pagers used in your android code. It combines the usage of observers and state drawables to indicate the current visible page's position in a expressive way.
 
 ## Implementation
-### In your app module gradle file, add this
+### [1] In your app module gradle file
 ```
 dependencies {
     implementation 'com.github.tizisdeepan:dots:1.0.0'
 }
 ```
 
-### In your project level gradle file, add this
+### [2] In your project level gradle file
 ```
 allprojects {
     repositories {
@@ -20,7 +20,7 @@ allprojects {
 }
 ```
 
-### Use DotsIndicator in you layout.xml like this,
+### [3] Use DotsIndicator in you layout.xml
 ```xml
 <com.make.dots.dotsindicator.DotsIndicator
     android:id="@+id/dotsIndicator"
@@ -36,7 +36,7 @@ allprojects {
     app:dot_width="8dp" />
 ```
 
-### Link your View Pager with the Dots Indicator like this,
+### [4] Link the View Pager with the Dots Indicator in your Java / Kotlin code
 ```kotlin
 dotsIndicator.setViewPager(imageViewPager)
 imageViewPager.adapter?.registerDataSetObserver(dotsIndicator.dataSetObserver)
