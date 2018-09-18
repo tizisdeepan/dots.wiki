@@ -42,16 +42,15 @@ dotsIndicator.setViewPager(imageViewPager)
 imageViewPager.adapter?.registerDataSetObserver(dotsIndicator.dataSetObserver)
 ```
 
-##Documentation
+## Documentation
+### XML
+1. dot_drawable: Drawable that is used to indicated the current selected page
+2. dot_drawable_unselected: Drawable that is used to indicated the unselected pages
+3. dot_height: Height of the Dot indicator in dp
+4. dot_width: Width of the Dot indicator in dp
+5. dot_margin: Marginal spaces between the Dots
 
-###XML
-
-dot_drawable: Drawable that is used to indicated the current selected page
-dot_drawable_unselected: Drawable that is used to indicated the unselected pages
-dot_height: Height of the Dot indicator in dp
-dot_width: Width of the Dot indicator in dp
-dot_margin: Marginal spaces between the Dots
-###Kotlin / Java
-
+### Kotlin / Java
 DotsIndicator.setViewPager(ViewPager): This attaches the DotsIndicator with the View Pager
+
 Voila! You have implemented a simple dots indicator for your View Pager now!
